@@ -3,9 +3,9 @@
 lockfile_version = 3
 
 [[tools."cargo:bacon"]]
-version = "3.26.0"
+version = "3.27.0"
 backend = "cargo:bacon"
-specifiers = ["3.26.0"]
+specifiers = ["3.27.0"]
 
 [[tools."github:EmbarkStudios/cargo-deny"]]
 version = "0.22.3"

@@ -44,9 +44,9 @@ jobs:
           ref: ${{ inputs.revision || github.sha }}
           fetch-depth: 0
           persist-credentials: false
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca  # v5.6.0
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01  # v5.6.2
         with:
-          version: v2026.12.6
+          version: v2026.12.11
           install_args: >-
             rust node python uv just github:crate-ci/typos actionlint yamllint jq
             npm:markdownlint-cli2 github:EmbarkStudios/cargo-deny github:crate-ci/committed ripgrep
@@ -187,9 +187,9 @@ jobs:
         with:
           ref: ${{ inputs.revision || github.sha }}
           persist-credentials: false
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca  # v5.6.0
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01  # v5.6.2
         with:
-          version: v2026.12.6
+          version: v2026.12.11
           install_args: rust
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6
         with:
