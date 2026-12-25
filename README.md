@@ -5,7 +5,7 @@ Safe Rust models, XML, and clients for Windows Task Scheduler.
 ## Installation
 
 ```sh
-cargo add windows-task --git https://github.com/P4suta/windows-task
+cargo add windows-task --git https://github.com/34dipity/windows-task
 ```
 
 ## Usage
