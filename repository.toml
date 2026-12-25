@@ -1,6 +1,6 @@
 name = "windows-task"
 summary = "Safe Rust models, XML, and clients for Windows Task Scheduler"
-install = "cargo add windows-task --git https://github.com/P4suta/windows-task"
+install = "cargo add windows-task --git https://github.com/34dipity/windows-task"
 usage_language = "rust"
 usage = '''
 use windows_task::model::{
@@ -21,4 +21,4 @@ license = "MIT OR Apache-2.0"
 
 [[consent]]
 contributor = "Yasunobu"
-evidence = "https://github.com/P4suta/windows-task/commit/a100f89878fef266661c86b503fb3da4307248e6"
+evidence = "https://github.com/34dipity/windows-task/commit/a100f89878fef266661c86b503fb3da4307248e6"

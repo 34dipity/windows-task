@@ -9,7 +9,7 @@ edition       = "2024"
 rust-version  = "1.85"
 license       = "MIT OR Apache-2.0"
 description   = "Complete, safe, task-oriented Rust interface to Windows Task Scheduler 2.0"
-repository    = "https://github.com/P4suta/windows-task"
+repository    = "https://github.com/34dipity/windows-task"
 authors       = ["Yasunobu Sakashita"]
 readme        = "README.md"
 
