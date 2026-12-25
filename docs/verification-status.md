@@ -8,7 +8,7 @@ the subsequent hosted checks separately.
 
 ## Pull request verification
 
-[PR 5](https://github.com/P4suta/windows-task/pull/5) is the development review.
+[PR 5](https://github.com/34dipity/windows-task/pull/5) is the development review.
 No release, publication or version tag has been performed.
 
 PR 5 was merged as `0fe5101`; its final revision `370e5f7` passed full Linux and
@@ -26,13 +26,10 @@ also updating the already-consumed current snapshot in the forward-update loop.
 No exclusion hides those results. A separate native security-section mutation
 run caught all 19 viable mutations, with one compile-invalid mutation.
 
-[PR 6](https://github.com/P4suta/windows-task/pull/6), merged as `67efe0d`, added
-actual provider log-clearing acceptance. CI `33964411517` passed both complete
-jobs: its disposable Windows fixture observed record 1, cleared the Operational
-channel, received terminal `HistoryGap` with native code `-2147023728`, and
-completed cleanup. Local/self-hosted attempts are rejected before connection;
-`pr6-local-clear-refused.log` retains the deliberate local refusal. Other
-retention/provider failure modes remain separate acceptance work.
+[PR 6](https://github.com/34dipity/windows-task/pull/6), merged as `67efe0d`, added actual provider log-clearing acceptance.
+CI `33964411517` passed both complete jobs: its disposable Windows fixture observed record 1, cleared the Operational channel, received terminal `HistoryGap` with native code `-2147023728`, and completed cleanup.
+Local/self-hosted attempts are rejected before connection; `pr6-local-clear-refused.log` retains the deliberate local refusal.
+Other retention/provider failure modes remain separate acceptance work.
 
 The subsequent handler diagnosis test reproduced an empty trace after a real
 `E_NOINTERFACE` (`pr7-unmarshal-first.log`). The corrected path records the native
@@ -40,10 +37,10 @@ error; normal native tests verify packet references, counters, no user execution
 on failure and a healthy restart. The optimized DLL fixture and local common CI
 also passed. Its hosted verification is tracked with that diagnostics change.
 
-[PR 7](https://github.com/P4suta/windows-task/pull/7) merged as `686e970`.
-Post-merge CI `33966509415` and CodeQL `33966509422` passed. Extended run
-`33965798135` passed 10,322,046 fuzz executions, 31 Miri tests and 10,000 native
-resource cycles. The mutation job retained the same six classified missed cases.
+[PR 7](https://github.com/34dipity/windows-task/pull/7) merged as `686e970`.
+Post-merge CI `33966509415` and CodeQL `33966509422` passed.
+Extended run `33965798135` passed 10,322,046 fuzz executions, 31 Miri tests and 10,000 native resource cycles.
+The mutation job retained the same six classified missed cases.
 
 The next acceptance extension passes actual read-only native missing-bookmark
 and invalid-handle tests, plus the stale/permission/timeout classification matrix
